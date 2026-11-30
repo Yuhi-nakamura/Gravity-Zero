@@ -72,7 +72,6 @@ void StartPlayer()
 	//アニメーション
 	StartAnimation(&g_PlayerData.standby, g_PlayerData.body.pos.x, g_PlayerData.body.pos.y, 1, 1, 130, 233, TRUE, 98, 175);
 	StartAnimation(&g_PlayerData.Dash, g_PlayerData.body.pos.x, g_PlayerData.body.pos.y, 4, 4, 256, 377, TRUE, 98, 175);
-	//g_PlayerData.Dash.sheetWidth = 1024;
 
 	//反転
 	g_PlayerData.Inversion = false;

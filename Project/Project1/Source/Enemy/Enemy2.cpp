@@ -75,8 +75,8 @@ void StartEnemy2()
 	g_Enemy2Data.body.Ground = false;
 
 	//アニメーション(あとで変更)
-	StartAnimation(&g_Enemy2Data.Enemysutandby, g_Enemy2Data.body.pos.x, g_Enemy2Data.body.pos.y, 1, 1, 0, 0, TRUE, 98, 175);
-	StartAnimation(&g_Enemy2Data.Enemymove, g_Enemy2Data.body.pos.x, g_Enemy2Data.body.pos.y, 1, 1, 0, 0, TRUE, 98, 175);
+	StartAnimation(&g_Enemy2Data.Enemysutandby, g_Enemy2Data.body.pos.x, g_Enemy2Data.body.pos.y, 1, 1, 549, 778, TRUE, 98, 175);
+	StartAnimation(&g_Enemy2Data.Enemymove, g_Enemy2Data.body.pos.x, g_Enemy2Data.body.pos.y, 1, 2, 887, 887, TRUE, 98, 175);
 	StartAnimation(&g_Enemy2Data.Enemydie, g_Enemy2Data.body.pos.x, g_Enemy2Data.body.pos.y, 1, 1, 0, 0, TRUE, 98, 175);
 }
 
@@ -182,7 +182,7 @@ void Enemy2Dead()
 	g_Enemy2Data.active = false;
 }
 
-void PlayerHitEnemy()
+void PlayerHitEnemy2()
 {
 	Enemy2Dead();
 	//PlaySE();
