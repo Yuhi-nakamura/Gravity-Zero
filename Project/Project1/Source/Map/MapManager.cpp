@@ -152,3 +152,31 @@ void ResolveMapCollisionX(Body* self, int range)
 	//ここからまだ
 
 }
+
+bool ThornHit(Body* body)
+{
+	//とげ当たり判定
+
+	for (int y = 0; y < MAP_CHIP_Y_NUM; y++)
+	{
+		for (int x = 0; x < MAP_CHIP_X_NUM; x++)
+		{
+			//マップチップ取得
+			MapChipData mapChipData = GetMapChipData(x, y);
+
+			//マップチップが棘以外無視
+			if (mapChipData.mapChip != THORN_BLOCK)continue;
+
+			//ブロック取得、当たり判定
+			BlockData* block = mapChipData.data;
+			if (block == nullptr)continue;
+
+			if (CheckSquareSquare(body->pos.x, body->pos.y, body->width, body->height,
+				block->pos.x, block->pos.y, block->width, block->height))
+			{
+				return true;
+			}
+		}
+	}
+	return false;
+}

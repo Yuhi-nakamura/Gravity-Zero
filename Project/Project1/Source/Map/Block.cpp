@@ -24,6 +24,14 @@ void LoadBlock()
 		MessageBox(NULL, "NormalBlock.pngを読み込めません",
 			"エラー", MB_OK);
 	}
+
+	g_Blockhandle[THORN_BLOCK] = LoadGraph("Data/Map/ThornBlock.png");
+
+	if (g_Blockhandle[THORN_BLOCK] == -1)
+	{
+		MessageBox(NULL, "ThornBlock.pngを読み込めません",
+			"エラー", MB_OK);
+	}
 }
 
 void StartBlock()

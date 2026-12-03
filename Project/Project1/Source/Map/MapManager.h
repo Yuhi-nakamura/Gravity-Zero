@@ -9,3 +9,6 @@ void DrawMap();
 void FinMap();
 
 void MoveWithMapCollisin(Body* body);
+
+//棘用
+bool ThornHit(Body* body);

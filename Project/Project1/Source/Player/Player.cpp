@@ -21,7 +21,7 @@
 #define PLAYER_INVISIBLE_TIME (3)
 
 //リスポーン待ち
-#define PLAYER_RESPAWN_WAIT (2) 
+#define PLAYER_RESPAWN_WAIT (120) 
 
 //矩形判定のサイズ
 #define PLAYER_BOX_COLLISION_WIDTH (98)
@@ -101,6 +101,13 @@ void StepPlayer()
 	//死んでいたら処理しない
 	if (!g_PlayerData.active)
 	{
+		g_PlayerData.respawnTimer--;
+
+		if (g_PlayerData.respawnTimer <= 0)
+		{
+			ReSpawnPlayer();
+		}
+
 		return;
 	}
 
@@ -223,6 +230,12 @@ void UpdatePlayer()
 	//当たり判定付き移動処理
 	MoveWithMapCollisin(&g_PlayerData.body);
 
+	if (ThornHit(&g_PlayerData.body))
+	{
+		PlayerDead();
+		return;
+	}
+
 	//アニメーション更新
 	if (g_PlayerData.body.move.x != 0.0f)
 	{
@@ -305,13 +318,6 @@ void PlayerDead()
 
 //敵と衝突
 void EnemyHit()
-{
-	PlayerDead();
-	ReSpawnPlayer();
-}
-
-//棘に衝突
-void PlayerHitThorn()
 {
 	PlayerDead();
 }
