@@ -44,7 +44,7 @@ void MoveWithMapCollisin(Body* body)
 			MapChipData mapChipData = GetMapChipData(x, y);
 
 			//マップチップが0のときは何もない
-			if (mapChipData.mapChip == 0)continue;
+			if (mapChipData.mapChip == BLOCK_TYPE_NONE || mapChipData.mapChip == THORN_BLOCK)continue;
 
 			//ブロック取得、当たり判定
 			BlockData* block = mapChipData.data;
@@ -85,7 +85,7 @@ void MoveWithMapCollisin(Body* body)
 			// マップチップ取得
 			MapChipData mapChipData = GetMapChipData(x, y);
 			// マップチップが0のときはなにもない
-			if (mapChipData.mapChip == 0) continue;
+			if (mapChipData.mapChip == BLOCK_TYPE_NONE || mapChipData.mapChip == THORN_BLOCK)continue;
 
 			// ブロック取得、当たり判定
 			BlockData* block = mapChipData.data;

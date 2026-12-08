@@ -14,6 +14,7 @@ enum MapChipType
 	NORMAL_BLOCK,
 	//MOVE_BLOCK, //ìÆÇ≠è∞
 	THORN_BLOCK, //ûô
+	KEY_BLOCK, //åÆ
 	BLOCK_TYPE_MAX,
 };
 

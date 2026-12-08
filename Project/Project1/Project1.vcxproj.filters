@@ -132,6 +132,9 @@
     <ClCompile Include="Source\Map\MoveBlock.cpp">
       <Filter>Source\Map</Filter>
     </ClCompile>
+    <ClCompile Include="Source\Map\Key.cpp">
+      <Filter>Source\Map</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Source\GameSetting\GameSetting.h">
@@ -213,6 +216,9 @@
       <Filter>Source\Enemy</Filter>
     </ClInclude>
     <ClInclude Include="Source\Map\MoveBlock.h">
+      <Filter>Source\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Map\Key.h">
       <Filter>Source\Map</Filter>
     </ClInclude>
   </ItemGroup>
