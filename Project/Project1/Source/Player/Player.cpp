@@ -301,6 +301,13 @@ bool ReSpawnPlayer()
 		g_PlayerData.body.pos.x = PLAYER_DEFAULT_POS_X;
 		g_PlayerData.body.pos.y = PLAYER_DEFAULT_POS_Y;
 
+		g_PlayerData.Inversion = false;
+		g_PlayerData.body.Ground = false;
+		g_PlayerData.body.move.x = 0.0f;
+		g_PlayerData.body.move.y = 0.0f;
+		g_PlayerData.TurnX = false;
+		g_PlayerData.body.moveBlock = -1;
+
 		//ÉäÉXÉ|Å[Éì
 		return true;
 	}
