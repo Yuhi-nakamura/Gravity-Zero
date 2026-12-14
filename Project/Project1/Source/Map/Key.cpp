@@ -1,8 +1,13 @@
 #include "Key.h"
+#include "../Camera/Camera.h"
+#include "../Player/Player.h"
+#include "../Collision/Collision.h"
 
 #define KEY_NUM (10)
 #define KEY_HEIGHT (50.0f)
 #define KEY_WIDTH (50.0f)
+
+int nowkey; //鍵の現在取得数
 
 KeyData g_KeyData[KEY_NUM] = {0};
 int g_Keyhandle = { 0 };
@@ -20,6 +25,7 @@ void InitKey()
 		g_KeyData[i].body.pos = VGet(0, 0, 0);
 		g_KeyData[i].handle = -1;
 	}
+	nowkey = 0;
 }
 
 void LoadKey()
@@ -49,5 +55,39 @@ void CreateKey(VECTOR pos)
 
 			return;
 		}
+	}
+}
+
+void DrawKey()
+{
+	CameraData camera = GetCamera();
+	KeyData* Key = g_KeyData;
+
+	for (int i = 0; i < KEY_NUM; i++, Key++)
+	{
+		if (Key->active)
+		{
+			DrawGraph(Key->body.pos.x - camera.posX, Key->body.pos.y - camera.posY, Key->handle, TRUE);
+		}
+	}
+
+	DrawFormatString(30, 30, GetColor(255, 255, 255), "KEY : %d / 10", nowkey);
+}
+
+void UpdateKey()
+{
+	KeyData* Key = g_KeyData;
+	PlayerData* player = GetPlayer();
+	for (int i = 0; i < KEY_NUM; i++, Key++)
+	{
+		if(Key->active)
+		{
+			if (CheckSquareSquarebody(&player->body, &Key->body))
+			{
+				Key->active = false;
+				nowkey++;
+			}
+		}
+		
 	}
 }

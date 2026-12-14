@@ -3,6 +3,7 @@
 #include "MapChip.h"
 #include "Block.h"
 #include "../Collision/Collision.h"
+#include "Key.h"
 
 void InitMap()
 {
@@ -23,6 +24,7 @@ void StartMap()
 void DrawMap()
 {
 	DrawBlock();
+	DrawKey();
 }
 
 void FinMap()
