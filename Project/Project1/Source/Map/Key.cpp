@@ -71,7 +71,7 @@ void DrawKey()
 		}
 	}
 
-	DrawFormatString(30, 30, GetColor(255, 255, 255), "KEY : %d / 10", nowkey);
+	DrawFormatString(0, 30, GetColor(255, 255, 255), "KEY : %d / 10", nowkey);
 }
 
 void UpdateKey()

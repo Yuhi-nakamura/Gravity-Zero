@@ -23,8 +23,10 @@ void StepCamera()
 	g_CameraData.posX = player->body.pos.x
 		+ player->body.width / 2 - SCREEN_WIDTH / 2;
 
-	g_CameraData.posY = player->body.pos.y
+	float targetY = player->body.pos.y
 		+ player->body.height / 2 - SCREEN_HEIGHT / 2;
+
+	g_CameraData.posY += (targetY - g_CameraData.posY) * 0.08f;
 
 }
 
