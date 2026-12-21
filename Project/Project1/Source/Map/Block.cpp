@@ -32,6 +32,14 @@ void LoadBlock()
 		MessageBox(NULL, "ThornBlock.pngを読み込めません",
 			"エラー", MB_OK);
 	}
+
+	g_Blockhandle[SAW_BLOCK] = LoadGraph("Data/Map/marunoko.png");
+
+	if (g_Blockhandle[SAW_BLOCK] == -1)
+	{
+		MessageBox(NULL, "maruunoko.pngを読み込めません",
+			"エラー", MB_OK);
+	}
 }
 
 void StartBlock()
@@ -78,8 +86,16 @@ BlockData* CreateBlock(MapChipType type, VECTOR pos)
 			block->type = type;
 			block->width = MAP_CHIP_WIDTH;
 			block->height = MAP_CHIP_HEIGHT;
+
+			if (type == SAW_BLOCK)
+			{
+				block->width = MAP_CHIP_SAW_WIDTH;
+				block->height = MAP_CHIP_SAW_HEIGHT;
+				return block;
+			}
 			return block;
 		}
+		
 	}
 	return nullptr;
 }

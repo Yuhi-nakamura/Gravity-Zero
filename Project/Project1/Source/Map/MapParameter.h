@@ -7,6 +7,8 @@
 #define MAP_CHIP_Y_NUM (30)
 #define MAP_CHIP_WIDTH (50.0f)
 #define MAP_CHIP_HEIGHT (50.0f)
+#define MAP_CHIP_SAW_WIDTH (100.0f)
+#define MAP_CHIP_SAW_HEIGHT (100.0f)
 
 enum MapChipType
 {
@@ -15,6 +17,7 @@ enum MapChipType
 	//MOVE_BLOCK, //ìÆÇ≠è∞
 	THORN_BLOCK, //ûô
 	KEY_BLOCK, //åÆ
+	SAW_BLOCK, //ä€ãò
 	BLOCK_TYPE_MAX,
 };
 
