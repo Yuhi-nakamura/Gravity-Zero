@@ -138,6 +138,9 @@
     <ClCompile Include="Source\Map\Saw.cpp">
       <Filter>Source\Map</Filter>
     </ClCompile>
+    <ClCompile Include="Source\Map\GravityLine.cpp">
+      <Filter>Source\Map</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Source\GameSetting\GameSetting.h">
@@ -225,6 +228,9 @@
       <Filter>Source\Map</Filter>
     </ClInclude>
     <ClInclude Include="Source\Map\Saw.h">
+      <Filter>Source\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Map\GravityLine.h">
       <Filter>Source\Map</Filter>
     </ClInclude>
   </ItemGroup>

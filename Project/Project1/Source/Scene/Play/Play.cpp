@@ -52,6 +52,7 @@ void UpdatePlay()
 
 	UpdateEnemy();
 
+	UpdateMap();
 	//ƒJƒƒ‰
 	StepCamera();
 }

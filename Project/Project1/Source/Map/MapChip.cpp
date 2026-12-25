@@ -3,6 +3,7 @@
 #include "../GameSetting/GameSetting.h"
 #include "MapParameter.h"
 #include "Block.h"
+#include "Saw.h"
 
 MapChipData g_MapChip[MAP_CHIP_Y_NUM][MAP_CHIP_X_NUM] = { 0 };
 
@@ -47,8 +48,15 @@ void CreateMap()
 			}
 
 			VECTOR pos = VGet(j * MAP_CHIP_WIDTH, i * MAP_CHIP_HEIGHT, 0.0f);
-
-			g_MapChip[i][j].data = CreateBlock(type, pos);
+			if (type == SAW_BLOCK)
+			{
+				CreateSaw(pos);
+				g_MapChip[i][j].data = nullptr;
+			}
+			else
+			{
+				g_MapChip[i][j].data = CreateBlock(type, pos);
+			}
 		}
 	}
 }

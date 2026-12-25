@@ -5,6 +5,7 @@
 void InitMap();
 void LoadMap();
 void StartMap();
+void UpdateMap();
 void DrawMap();
 void FinMap();
 
