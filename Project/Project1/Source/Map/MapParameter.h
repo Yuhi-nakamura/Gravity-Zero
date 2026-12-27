@@ -14,10 +14,10 @@ enum MapChipType
 {
 	BLOCK_TYPE_NONE,
 	NORMAL_BLOCK,
-	//MOVE_BLOCK, //ìÆÇ≠è∞
 	THORN_BLOCK, //ûô
 	KEY_BLOCK, //åÆ
 	SAW_BLOCK, //ä€ãò
+	GRAVITYLINE_BLOCK, //ã≠êßîΩì]
 	BLOCK_TYPE_MAX,
 };
 

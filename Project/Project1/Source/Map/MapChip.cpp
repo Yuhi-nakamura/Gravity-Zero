@@ -4,6 +4,7 @@
 #include "MapParameter.h"
 #include "Block.h"
 #include "Saw.h"
+#include "GravityLine.h"
 
 MapChipData g_MapChip[MAP_CHIP_Y_NUM][MAP_CHIP_X_NUM] = { 0 };
 
@@ -51,6 +52,11 @@ void CreateMap()
 			if (type == SAW_BLOCK)
 			{
 				CreateSaw(pos);
+				g_MapChip[i][j].data = nullptr;
+			}
+			else if (type == GRAVITYLINE_BLOCK)
+			{
+				CreateGravityLine(pos);
 				g_MapChip[i][j].data = nullptr;
 			}
 			else

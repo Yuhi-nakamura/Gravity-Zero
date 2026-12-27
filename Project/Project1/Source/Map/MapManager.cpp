@@ -5,10 +5,12 @@
 #include "../Collision/Collision.h"
 #include "Key.h"
 #include "Saw.h"
+#include "GravityLine.h"
 
 void InitMap()
 {
 	InitSaw();
+	InitGravityLine();
 }
 
 void LoadMap()
@@ -26,6 +28,7 @@ void StartMap()
 void UpdateMap()
 {
 	UpdateSaw();
+	UpdateGravityLine();
 }
 
 void DrawMap()
@@ -33,6 +36,7 @@ void DrawMap()
 	DrawBlock();
 	DrawKey();
 	DrawSaw();
+	DrawGravityLine();
 }
 
 void FinMap()
