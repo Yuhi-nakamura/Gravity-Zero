@@ -1,25 +1,17 @@
 #pragma once
-#include "../Collision/CollisionParameter.h"
 #include "MapParameter.h"
-#include "DxLib.h"
 
 struct MoveBlockData
 {
 	bool active;
-	int handle;
-	MapChipType type;
-	float width;
-	float height;
-	Body body; //当たり判定ボディ
-	int direction; //方向
-
+	Body body;
+	VECTOR startPos;//移動開始
+	VECTOR endPos;//移動終了
+	float speed;
+	bool direction;//方向
 };
 
-//関数
 void InitMoveBlock();
-void LoadMoveBlock();
-void StartMoveBlock();
-void StepMoveBlock();
+void CreateMoveBlock();
 void UpdateMoveBlock();
 void DrawMoveBlock();
-void FinMoveBlock();

@@ -48,9 +48,15 @@ void DrawGravityLine()
 	{
 		if (GravityLine->active)
 		{
+			DrawLine((GravityLine->body.pos.x - 1) - camera.posX, (GravityLine->body.pos.y - 1) - camera.posY,
+				(GravityLine->body.pos.x + GravityLine->body.width - 1 )- camera.posX, (GravityLine->body.pos.y - 1) - camera.posY,
+				GetColor(0, 180, 220));
 			DrawLine(GravityLine->body.pos.x - camera.posX, GravityLine->body.pos.y - camera.posY,
-				GravityLine->body.pos.x + GravityLine->body.width - camera.posX, GravityLine->body.pos.y - camera.posY,
-				GetColor(0, 100, 255));
+				GravityLine->body.pos.x + GravityLine->body.width - camera.posX,GravityLine->body.pos.y - camera.posY,
+				GetColor(100, 200, 255));
+			DrawLine((GravityLine->body.pos.x + 1) - camera.posX, (GravityLine->body.pos.y + 1) - camera.posY,
+				GravityLine->body.pos.x + GravityLine->body.width - camera.posX, (GravityLine->body.pos.y + 1) - camera.posY,
+				GetColor(200, 255, 255));
 		}
 	}
 }
