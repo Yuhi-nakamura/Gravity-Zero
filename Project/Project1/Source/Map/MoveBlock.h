@@ -12,6 +12,7 @@ struct MoveBlockData
 };
 
 void InitMoveBlock();
-void CreateMoveBlock();
+void LoadMoveBlock();
+void CreateMoveBlock(VECTOR pos);
 void UpdateMoveBlock();
 void DrawMoveBlock();
