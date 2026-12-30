@@ -9,6 +9,8 @@
 #define MAP_CHIP_HEIGHT (50.0f)
 #define MAP_CHIP_SAW_WIDTH (100.0f)
 #define MAP_CHIP_SAW_HEIGHT (100.0f)
+//ƒLƒƒƒ‰‚ÌŽüˆÍ‰½ƒ}ƒX
+#define PLAYER_CHECK_NUM (5)
 
 enum MapChipType
 {

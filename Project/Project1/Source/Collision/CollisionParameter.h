@@ -4,6 +4,7 @@
 struct Body
 {
 	VECTOR pos;
+	VECTOR prevPos; //前のフレーム座標
 	VECTOR move;
 	float width;
 	float height;

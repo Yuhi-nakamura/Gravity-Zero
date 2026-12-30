@@ -27,9 +27,6 @@
 #define PLAYER_BOX_COLLISION_WIDTH (98)
 #define PLAYER_BOX_COLLISION_HEIGHT (175)
 
-//ƒLƒƒƒ‰‚ÌüˆÍ‰½ƒ}ƒX
-#define PLAYER_CHECK_NUM (5)
-
 PlayerData g_PlayerData = { 0 };
 
 void InitPlayer()
@@ -216,7 +213,7 @@ void StepPlayer()
 	}
 
 	//“®‚­°
-	if (g_PlayerData.body.moveBlock != NULL)
+	if (g_PlayerData.body.moveBlock != -1)
 	{
 		
 	}

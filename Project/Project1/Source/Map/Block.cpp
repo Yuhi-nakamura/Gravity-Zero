@@ -72,6 +72,11 @@ BlockData* CreateBlock(MapChipType type, VECTOR pos)
 	{
 		if (!block->active)
 		{
+			block->body.pos = pos;
+			block->body.prevPos = pos;
+			block->body.width = MAP_CHIP_WIDTH;
+			block->body.height = MAP_CHIP_HEIGHT;
+
 			block->active = true;
 			block->handle = g_Blockhandle[type];
 			block->pos = pos;
