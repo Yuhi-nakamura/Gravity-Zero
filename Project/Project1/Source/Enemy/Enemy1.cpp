@@ -99,7 +99,7 @@ void StepEnemy1()
 	}
 
 	//d—Í
-	StepEnemyGravity();
+	StepEnemyGravity(&g_EnemyData);
 }
 
 void UpdateEnemy1()
@@ -166,7 +166,7 @@ void UpdateEnemy1()
 
 	if (player != nullptr)
 	{
-		g_EnemyData.Inversion = player->Inversion;
+		//g_EnemyData.Inversion = player->Inversion;
 
 		if (player->active)
 		{

@@ -57,31 +57,46 @@ void ReverseGravity()
 }
 
 //Enemy—pd—Í
-void StepEnemyGravity()
+void StepEnemyGravity(EnemyData* enemy)
 {
-	PlayerData* player = GetPlayer();
+	/*PlayerData* player = GetPlayer();
 
-	if (player == nullptr)return;
+	if (player == nullptr)return;*/
 
 	//’Êí
-	if (player->Inversion == false)
+	if (enemy->Inversion == false)
 	{
-		g_EnemyData.body.move.y += GRAVITY_POWER;
+		enemy->body.move.y += GRAVITY_POWER;
 
-		if (g_EnemyData.body.move.y > FALL_SPEED)
+		if (enemy->body.move.y > FALL_SPEED)
 		{
-			g_EnemyData.body.move.y = FALL_SPEED;
+			enemy->body.move.y = FALL_SPEED;
 		}
 	}
 
 	//”½“]
 	else
 	{
-		g_EnemyData.body.move.y -= GRAVITY_POWER;
+		enemy->body.move.y -= GRAVITY_POWER;
 
-		if (g_EnemyData.body.move.y < -FALL_SPEED)
+		if (enemy->body.move.y < -FALL_SPEED)
 		{
-			g_EnemyData.body.move.y = -FALL_SPEED; 
+			enemy->body.move.y = -FALL_SPEED;
 		}
 	}
+}
+
+bool RangeGravity(EnemyData* enemy)
+{
+	PlayerData* player = GetPlayer();
+	if (player == nullptr)
+	{
+		return false;
+	}
+
+	if (enemy == nullptr)
+	{
+		return false;
+	}
+
 }

@@ -52,11 +52,20 @@ void FinMap()
 //マップとの当たり判定と移動処理
 void MoveWithMapCollisin(Body* body)
 {
+	//前のフレームの床番号
+	int oldmoveblock = body->moveBlock;
+
 	//直前の座標保存
 	body->prevPos = body->pos;
 
 	//接地状態をリセット
 	body->Ground = false;
+	body->moveBlock = -1;
+
+	if (oldmoveblock >= 0 && oldmoveblock < MOVE_BLOCK_NUM)
+	{
+		body->pos.x += g_MoveBlock[oldmoveblock].body.move.x;
+	}
 
 	//X軸の衝突処理
 	ResolveMapCollisionX(body, PLAYER_CHECK_NUM);
@@ -172,7 +181,35 @@ void ResolveMapCollisionY(Body* self, int range)
 				}
 			}
 		}
+		
 	}
+
+	MoveBlockData* moveblock = g_MoveBlock;
+	for (int i = 0; i < MOVE_BLOCK_NUM; i++, moveblock++)
+	{
+		if (moveblock->active)
+		{
+			if (CheckSquareSquarebody(self, &moveblock->body))
+			{
+				if (self->move.y > 0.0f && self->prevPos.y + self->height <= moveblock->body.prevPos.y)
+				{
+					self->pos.y = moveblock->body.pos.y - self->height;
+					self->Ground = true;
+					self->move.y = 0.0f;
+					self->moveBlock = i;
+				}
+				else if (self->move.y < 0.0f && self->prevPos.y + self->height >= moveblock->body.prevPos.y + moveblock->body.height)
+				{
+					self->pos.y = moveblock->body.pos.y + moveblock->body.height;
+					self->Ground = true;
+					self->move.y = 0.0f;
+					self->moveBlock = i;
+				}
+			}
+		}
+	}
+
+
 }
 
 bool ThornHit(Body* body)

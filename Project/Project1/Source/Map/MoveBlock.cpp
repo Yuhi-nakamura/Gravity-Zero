@@ -1,7 +1,6 @@
 #include "MoveBlock.h"
 #include "../Camera/Camera.h"
 
-#define MOVE_BLOCK_NUM (20)
 #define MOVE_BLOCK_HEIGHT (30)
 #define MOVE_BLOCK_WIDTH (100)
 #define MOVE_BLOCK_SPEED (5)
@@ -16,6 +15,10 @@ void InitMoveBlock()
 	{
 		moveblock->active = false;
 		moveblock->body.pos = VGet(0, 0, 0);
+		moveblock->body.prevPos = VGet(0, 0, 0);
+		moveblock->body.move = VGet(0, 0, 0);
+		moveblock->body.Ground = false;
+		moveblock->body.moveBlock = -1;
 		moveblock->body.width = 0.0f;
 		moveblock->body.height = 0.0f;
 		moveblock->startPos = VGet(0, 0, 0);
@@ -40,6 +43,10 @@ void CreateMoveBlock(VECTOR pos)
 			moveblock->active = true;
 			moveblock->startPos = pos;
 			moveblock->body.pos = pos;
+			moveblock->body.prevPos = pos;
+			moveblock->body.move = VGet(0, 0, 0);
+			moveblock->body.Ground = false;
+			moveblock->body.moveBlock = -1;
 			moveblock->endPos = VGet(moveblock->body.pos.x + 300, moveblock->body.pos.y, moveblock->body.pos.z);
 			moveblock->body.height = MOVE_BLOCK_HEIGHT;
 			moveblock->body.width = MOVE_BLOCK_WIDTH;
@@ -58,6 +65,8 @@ void UpdateMoveBlock()
 	{
 		if (moveblock->active)
 		{
+			moveblock->body.prevPos = moveblock->body.pos;
+
 			if (moveblock->direction == false)
 			{
 				moveblock->body.pos.x += moveblock->speed;
@@ -74,6 +83,7 @@ void UpdateMoveBlock()
 					moveblock->direction = false;
 				}
 			}
+			moveblock->body.move.x = moveblock->body.pos.x - moveblock->body.prevPos.x;
 		}
 	}
 }
