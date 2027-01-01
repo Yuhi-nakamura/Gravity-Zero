@@ -2,6 +2,8 @@
 #include "../Player/Player.h"
 #include "../Enemy/EnemyParameter.h"
 #include "../Enemy/Enemy1.h"
+#include <math.h>
+#include "Gravity.h"
 
 #define GRAVITY_POWER (0.4f) //1フレームごとに加算する重力加速度
 #define FALL_SPEED (10.0f) //落下速度上限
@@ -40,7 +42,10 @@ void StepGravity()
 
 void ReverseGravity()
 {
+
 	PlayerData* player = GetPlayer();
+	
+	if (player == nullptr)return;
 
 	if (player->Inversion == false)
 	{
@@ -53,6 +58,13 @@ void ReverseGravity()
 		player->Inversion = false;
 		player->body.move.y = 0.0f;
 		player->body.Ground = false;
+	}
+
+	EnemyData* enemy = &g_EnemyData;
+
+	if (RangeGravity(enemy))
+	{
+		enemy->Inversion = player->Inversion;
 	}
 }
 
@@ -93,10 +105,27 @@ bool RangeGravity(EnemyData* enemy)
 	{
 		return false;
 	}
-
 	if (enemy == nullptr)
 	{
 		return false;
 	}
 
+	float playercenterX = player->body.pos.x + player->body.width / 2;
+	float playercenterY = player->body.pos.y + player->body.height / 2;
+
+	float enemycenterX = enemy->body.pos.x + enemy->body.width / 2;
+	float enemycenterY = enemy->body.pos.y + enemy->body.height / 2;
+
+    float distanceX =  fabsf(playercenterX - enemycenterX);
+
+	float distanceY =  fabsf(playercenterY - enemycenterY);
+
+	if (distanceX <= 250 && distanceY <= 250)
+	{
+		return true;
+	}
+	else
+	{
+		return false;
+	}
 }

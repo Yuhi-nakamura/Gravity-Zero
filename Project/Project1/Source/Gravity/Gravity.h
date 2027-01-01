@@ -10,4 +10,4 @@ void ReverseGravity();//”½“]
 void StepEnemyGravity(EnemyData*);
 
 //”ÍˆÍ”»’è—p
-bool RengeGravity(EnemyData*);
+bool RangeGravity(EnemyData*);

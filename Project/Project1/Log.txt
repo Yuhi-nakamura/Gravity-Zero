@@ -1,11 +1,11 @@
 ﻿0:ChangeWindowMode実行 
 0:ウインドウモードフラグが立てられました
-1:ＤＸライブラリの初期化処理開始
+2:ＤＸライブラリの初期化処理開始
 2:	システムの情報を出力します
 2:		ＤＸライブラリ Ver3.24f
 2:		論理プロセッサの数 : 20
-3:		ＯＳ  Windows11 ( Build 26300  )
-103:		現時点のＣＰＵ動作速度：大体3.84GHz
+2:		ＯＳ  Windows11 ( Build 26300  )
+103:		現時点のＣＰＵ動作速度：大体3.83GHz
 103:		ＭＭＸ命令を使用します
 103:		ＳＳＥ命令が使用可能です
 103:		ＳＳＥ２命令が使用可能です
@@ -13,178 +13,178 @@
 105:		ＣＰＵ名：Intel(R) Core(TM) Ultra 7 265KF
 105:	ＣＯＭの初期化... 成功
 108:	非同期読み込み処理の初期化...成功
-109:	ファイルアクセス処理の初期化...成功
-109:	メモリ総量:32388.87MB  空きメモリ領域:21855.46MB 
-110:	タイマーの精度を検査します
-110:	精度結果 更新回数 マルチメディアタイマー：0  パフォーマンスカウンター：60
-110:	 パフォーマンスカウンターを使用します タイマー精度 : 10000.000000 KHz 
-111:	 
-111:	ソフトの二重起動検査... 二重起動はされていませんでした
+108:	ファイルアクセス処理の初期化...成功
+109:	メモリ総量:32388.87MB  空きメモリ領域:19683.89MB 
+109:	タイマーの精度を検査します
+109:	精度結果 更新回数 マルチメディアタイマー：0  パフォーマンスカウンター：60
+109:	 パフォーマンスカウンターを使用します タイマー精度 : 10000.000000 KHz 
+110:	 
+110:	ソフトの二重起動検査... 二重起動はされていませんでした
 111:	ウインドウクラスを登録します... 登録に成功しました
 111:	ウインドウモード起動用のウインドウを作成します
 111:	ディスプレイ情報のセットアップ開始
 112:		モニターの数：1  ディスプレイデバイスの数：4
 112:		No.0  モニター名：\\.\DISPLAY1　2560x1440　32bit　60Hz  96x96dpi
-142:	ディスプレイ情報のセットアップ完了
-143:	ウインドウ矩形 ( 464, 219 )-( 2080, 1158 )
-145:	ウインドウの作成に成功しました
-145:	ウインドウを表示します
-160:	ＩＭＥを無効にしました
-161:	ウインドウスタイルをウインドウモード用に変更します... 完了
-182:	XInput DLL の読み込み中... 成功
-185:	DirectInput関係初期化処理
-185:		DirectInput8 の取得を試みます...成功
-195:			引き続き初期化処理... 初期化成功
-196:		ジョイパッドの初期化... 
-196:			XInput 対応コントローラーのチェックを開始します
-196:				XInput 対応コントローラー No.0 をチェック
-198:				XInput 対応コントローラー No.0 の接続を確認しました
-198:				XInput 対応コントローラー No.0 を入力ナンバー 0 で登録します
-199:				XInput 対応コントローラー No.1 をチェック
-199:				XInput 対応コントローラー No.1 の接続は確認できませんでした
-199:				XInput 対応コントローラー No.2 をチェック
-200:				XInput 対応コントローラー No.2 の接続は確認できませんでした
-200:				XInput 対応コントローラー No.3 をチェック
-200:				XInput 対応コントローラー No.3 の接続は確認できませんでした
-200:			XInput 対応コントローラーのチェック完了
-201:			DirectInput 対応ジョイパッドの列挙を開始します
-210:				DirectInput 対応入力装置を検出しました
-210:						Device Product GUID  : c21d046d,0000,0000,00,00,50,49,44,56,49,44
-210:						Device Instance GUID : 7452a9f0,c694,11f1,80,01,44,45,53,54,00,00
-210:					DirectInputDevice8 の作成... 成功
-211:					DirectInputDevice の情報を取得します... 成功
-211:						Device Product Name  : Controller (Gamepad F310)
-211:						Device Instance Name : Controller (Gamepad F310)
-211:					検出した DirectInput 対応入力装置が Xbox360コントローラーか確認... 不一致
-212:					検出した DirectInput 対応入力装置が XboxOneコントローラーか確認... 不一致
-212:					検出した DirectInput 対応入力装置が XInput 対応コントローラーか確認... 一致
-364:				検出した DirectInput 対応入力装置の初期化を中断します
-371:			DirectInput 対応ジョイパッドの列挙終了
-372:		ジョイパッドの初期化は正常に終了しました
-372:		マウスデバイスの初期化... 初期化成功
-373:		キーボードデバイスの初期化... 初期化成功
-376:	DirectInput 関連の初期化は正常に終了しました
-378:	WASAPI の初期化を行います
-381:		デバイス名 : Realtek HD Audio 2nd output (Realtek(R) Audio)
-384:		デフォルト遅延時間 : 10.000 ms
-384:		最小遅延時間       : 3.000 ms
-384:		遅延時間           : 10.000 ms
-385:		チャンネル数  　   : 2 ch
-385:		量子化ビット深度   : 32 bit
-385:		有効ビット深度　   : 32 bit
-386:		サンプリングレート : 48000 Hz
-386:		データ形式         : 浮動小数点型
-401:		動作モード         : 共有モード
-401:	WASAPI の初期化は正常に終了しました
-404:	d3d11.dll の読み込み.... 成功
-406:	dxgi.dll の読み込み.... 成功
-406:	API CreateDXGIFactory2 のアドレスを取得します.... 成功
-407:	IDXGIFactory2 を作成します.... 成功
-416:	API CreateDXGIFactory6 のアドレスを取得します.... 成功
-416:	IDXGIAdapter を列挙
-417:		Adapter No.0 Desc:NVIDIA GeForce RTX 5070  VRAM:11943MB
-417:			Output Device No.0 Name:\\.\DISPLAY1 ( 0, 0 )-( 2560, 1440 )
-417:		Adapter No.1 Desc:Microsoft Basic Render Driver  VRAM:0MB
-417:	API D3D11CreateDevice のアドレスを取得します.... 成功
-418:	IDXGIAdapter を取得します.... 成功
-418:	IDXGIAdapter1 を取得します.... 成功
-419:	IDXGIAdapter2 を取得します.... 成功
-419:	IDXGIAdapter3 を取得します.... 成功
-419:	IDXGIAdapter4 を取得します.... 成功
-420:	Direct3D 11 FeatureLevel 11_0 以上を対象とします
-420:	ID3D11Device オブジェクトを取得します.... 成功
-550:	IDXGIDevice1 を取得します.... 成功
-551:	IDXGIDevice1->SetMaximunFrameLatency( 1 ); を実行しました
-551:	[ウインドウモード 1600x900 ( 480, 257 )-( 2080, 1157 )]
-551:	IDXGISwapChain2 を作成します.... 成功
-552:	IDXGIFactory2->CreateSwapChainForHwnd の戻り値：0x00000000
-552:	IDXGIOutput を取得します.... 成功
-552:	Graphics Device:NVIDIA GeForce RTX 5070
-553:	画面のフォーマットは DXGI_FORMAT_R8G8B8A8_UNORM です
-553:	16bit Zバッファフォーマットは DXGI_FORMAT_D16_UNORM です
-553:	24bit Zバッファフォーマットは DXGI_FORMAT_D24_UNORM_S8_UINT です
-553:	32bit Zバッファフォーマットは DXGI_FORMAT_D32_FLOAT です
-554:	16bit カラーフォーマットは DXGI_FORMAT_B5G6R5_UNORM です
-554:	32bit カラーフォーマットは DXGI_FORMAT_B8G8R8X8_UNORM です
-554:	アルファ付き 16bit カラーフォーマットは DXGI_FORMAT_B4G4R4A4_UNORM です
-554:	アルファ付き 32bit カラーフォーマットは DXGI_FORMAT_R8G8B8A8_UNORM です
-554:	アルファテスト用 16bit カラーフォーマットは DXGI_FORMAT_B5G5R5A1_UNORM です
-555:	アルファテスト用 32bit カラーフォーマットは DXGI_FORMAT_R8G8B8A8_UNORM です
-555:	ＤＸＴ１テクスチャフォーマットは DXGI_FORMAT_BC1_UNORM です
-555:	ＤＸＴ２テクスチャフォーマットは使えません
-555:	ＤＸＴ３テクスチャフォーマットは DXGI_FORMAT_BC2_UNORM です
-556:	ＤＸＴ４テクスチャフォーマットは使えません
-556:	ＤＸＴ５テクスチャフォーマットは DXGI_FORMAT_BC3_UNORM です
-556:	BC7_UNORM テクスチャフォーマットは DXGI_FORMAT_BC7_UNORM です
-556:	BC7_UNORM_SRGB テクスチャフォーマットは DXGI_FORMAT_BC7_UNORM_SRGB です
-556:	ABGR 整数 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16B16A16_UNORM です
-557:	ABGR 浮動小数点 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16B16A16_FLOAT です
-557:	ABGR 浮動小数点 32 ビット型カラーフォーマットは DXGI_FORMAT_R32G32B32A32_FLOAT です
-557:	１チャンネル整数 8 ビット型カラーフォーマットは DXGI_FORMAT_R8_UNORM です
-557:	１チャンネル整数 16 ビット型カラーフォーマットは DXGI_FORMAT_R16_UNORM です
-557:	１チャンネル浮動小数点 16 ビット型カラーフォーマットは DXGI_FORMAT_R16_FLOAT です
-558:	１チャンネル浮動小数点 32 ビット型カラーフォーマットは DXGI_FORMAT_R32_FLOAT です
-558:	２チャンネル整数 8 ビット型カラーフォーマットは DXGI_FORMAT_R8G8_UNORM です
-558:	２チャンネル整数 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16_UNORM です
-558:	２チャンネル浮動小数点 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16_FLOAT です
-558:	２チャンネル浮動小数点 32 ビット型カラーフォーマットは DXGI_FORMAT_R32G32_FLOAT です
-559:	描画用 16bit カラーフォーマットは DXGI_FORMAT_B5G6R5_UNORM です
-559:	描画用 32bit カラーフォーマットは DXGI_FORMAT_B8G8R8X8_UNORM です
-559:	描画用アルファ付き 32bit カラーフォーマットは DXGI_FORMAT_R8G8B8A8_UNORM です
-559:	描画用 ABGR 整数 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16B16A16_UNORM です
-559:	描画用 ABGR 浮動小数点 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16B16A16_FLOAT です
-560:	描画用 ABGR 浮動小数点 32 ビット型カラーフォーマットは DXGI_FORMAT_R32G32B32A32_FLOAT です
-560:	描画用１チャンネル整数 8 ビット型カラーフォーマットは DXGI_FORMAT_R8_UNORM です
-560:	描画用１チャンネル整数 16 ビット型カラーフォーマットは DXGI_FORMAT_R16_UNORM です
-560:	描画用１チャンネル浮動小数点 16 ビット型カラーフォーマットは DXGI_FORMAT_R16_FLOAT です
-560:	描画用１チャンネル浮動小数点 32 ビット型カラーフォーマットは DXGI_FORMAT_R32_FLOAT です
-561:	描画用２チャンネル整数 8 ビット型カラーフォーマットは DXGI_FORMAT_R8G8_UNORM です
-561:	描画用２チャンネル整数 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16_UNORM です
-561:	描画用２チャンネル浮動小数点 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16_FLOAT です
-561:	描画用２チャンネル浮動小数点 32 ビット型カラーフォーマットは DXGI_FORMAT_R32G32_FLOAT です
-561:	使用する機能レベル:D3D_FEATURE_LEVEL_11_1
-562:	同時にレンダリングできるバッファの数:8
-562:	最大テクスチャサイズ　幅:16384 高さ:16384
-562:	標準描画用の頂点バッファの作成.... 成功
-563:	シェーダーコード関係の初期化.... 成功
-576:	各種シェーダー用定数バッファの作成.... 成功
-577:	各種 ID3D11InputLayout の作成.... 成功
-586:	画像の単純転送処理の初期化... 成功
-587:	深度バッファを作成します.... 成功
-589:	フォントの初期化を行います
-591:	フォントの初期化は正常に終了しました
-668:	文字コードバッファの初期化を行います... 完了しました
-686:ＤＸライブラリの初期化処理終了
-702:画像ファイル C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\UI\KEY.png がありません
-706:File Open Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\BGM
-706:Sound File Load Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\BGM
-707:File Open Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\BGM
-707:Sound File Load Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\BGM
-708:File Open Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\BGM
-708:Sound File Load Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\BGM
-709:File Open Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\SE\Player_Die.mp3
-709:Sound File Load Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\SE\Player_Die.mp3
-709:File Open Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sond\SE\Enemy1_Die.mp3
-709:Sound File Load Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sond\SE\Enemy1_Die.mp3
-710:File Open Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\SE\Enenmy2_Die.mp3
-710:Sound File Load Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\SE\Enenmy2_Die.mp3
-754:画像ファイル C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Player\Player_Inversion.png がありません
-786:画像ファイル C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Enemy\Enemy2_png がありません
-814:画像ファイル C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Enemy\Enemy2_die.png がありません
-31683:ウインドウを閉じようとしています
-31686:ウインドウが破棄されようとしています
-31687:ソフトを終了する準備が整いました
-31689:フォントの初期化を行います
-31689:フォントの初期化は正常に終了しました
-31730:d3d11.dll の解放 1
-31730:dxgi.dll の解放 1
-31731:Direct3D11 のオブジェクト数を出力
-31731:Direct3D11 のオブジェクト合計数 : 0
-31731:DirectInput 関連の終了処理... 完了
-31734:サウンド関連の終了処理... 完了
-31741:ウィンドウ関連の終了処理... 完了
-31807:ＣＯＭを終了... 完了
-31807:
-31807:Alloc memory dump
-31808:	Total size:0(0.000kb)  Alloc num:0
-31808:
+127:	ディスプレイ情報のセットアップ完了
+127:	ウインドウ矩形 ( 464, 219 )-( 2080, 1158 )
+129:	ウインドウの作成に成功しました
+130:	ウインドウを表示します
+146:	ＩＭＥを無効にしました
+146:	ウインドウスタイルをウインドウモード用に変更します... 完了
+168:	XInput DLL の読み込み中... 成功
+171:	DirectInput関係初期化処理
+171:		DirectInput8 の取得を試みます...成功
+180:			引き続き初期化処理... 初期化成功
+181:		ジョイパッドの初期化... 
+181:			XInput 対応コントローラーのチェックを開始します
+182:				XInput 対応コントローラー No.0 をチェック
+184:				XInput 対応コントローラー No.0 の接続を確認しました
+184:				XInput 対応コントローラー No.0 を入力ナンバー 0 で登録します
+185:				XInput 対応コントローラー No.1 をチェック
+185:				XInput 対応コントローラー No.1 の接続は確認できませんでした
+185:				XInput 対応コントローラー No.2 をチェック
+186:				XInput 対応コントローラー No.2 の接続は確認できませんでした
+186:				XInput 対応コントローラー No.3 をチェック
+186:				XInput 対応コントローラー No.3 の接続は確認できませんでした
+187:			XInput 対応コントローラーのチェック完了
+187:			DirectInput 対応ジョイパッドの列挙を開始します
+189:				DirectInput 対応入力装置を検出しました
+189:						Device Product GUID  : c21d046d,0000,0000,00,00,50,49,44,56,49,44
+190:						Device Instance GUID : 7452a9f0,c694,11f1,80,01,44,45,53,54,00,00
+190:					DirectInputDevice8 の作成... 成功
+191:					DirectInputDevice の情報を取得します... 成功
+191:						Device Product Name  : Controller (Gamepad F310)
+191:						Device Instance Name : Controller (Gamepad F310)
+192:					検出した DirectInput 対応入力装置が Xbox360コントローラーか確認... 不一致
+192:					検出した DirectInput 対応入力装置が XboxOneコントローラーか確認... 不一致
+192:					検出した DirectInput 対応入力装置が XInput 対応コントローラーか確認... 一致
+374:				検出した DirectInput 対応入力装置の初期化を中断します
+381:			DirectInput 対応ジョイパッドの列挙終了
+381:		ジョイパッドの初期化は正常に終了しました
+381:		マウスデバイスの初期化... 初期化成功
+382:		キーボードデバイスの初期化... 初期化成功
+384:	DirectInput 関連の初期化は正常に終了しました
+387:	WASAPI の初期化を行います
+390:		デバイス名 : Realtek HD Audio 2nd output (Realtek(R) Audio)
+393:		デフォルト遅延時間 : 10.000 ms
+394:		最小遅延時間       : 3.000 ms
+394:		遅延時間           : 10.000 ms
+395:		チャンネル数  　   : 2 ch
+395:		量子化ビット深度   : 32 bit
+395:		有効ビット深度　   : 32 bit
+395:		サンプリングレート : 48000 Hz
+396:		データ形式         : 浮動小数点型
+408:		動作モード         : 共有モード
+408:	WASAPI の初期化は正常に終了しました
+412:	d3d11.dll の読み込み.... 成功
+415:	dxgi.dll の読み込み.... 成功
+415:	API CreateDXGIFactory2 のアドレスを取得します.... 成功
+416:	IDXGIFactory2 を作成します.... 成功
+429:	API CreateDXGIFactory6 のアドレスを取得します.... 成功
+430:	IDXGIAdapter を列挙
+430:		Adapter No.0 Desc:NVIDIA GeForce RTX 5070  VRAM:11943MB
+430:			Output Device No.0 Name:\\.\DISPLAY1 ( 0, 0 )-( 2560, 1440 )
+431:		Adapter No.1 Desc:Microsoft Basic Render Driver  VRAM:0MB
+431:	API D3D11CreateDevice のアドレスを取得します.... 成功
+432:	IDXGIAdapter を取得します.... 成功
+432:	IDXGIAdapter1 を取得します.... 成功
+433:	IDXGIAdapter2 を取得します.... 成功
+434:	IDXGIAdapter3 を取得します.... 成功
+434:	IDXGIAdapter4 を取得します.... 成功
+434:	Direct3D 11 FeatureLevel 11_0 以上を対象とします
+435:	ID3D11Device オブジェクトを取得します.... 成功
+589:	IDXGIDevice1 を取得します.... 成功
+590:	IDXGIDevice1->SetMaximunFrameLatency( 1 ); を実行しました
+590:	[ウインドウモード 1600x900 ( 480, 257 )-( 2080, 1157 )]
+591:	IDXGISwapChain2 を作成します.... 成功
+592:	IDXGIFactory2->CreateSwapChainForHwnd の戻り値：0x00000000
+592:	IDXGIOutput を取得します.... 成功
+593:	Graphics Device:NVIDIA GeForce RTX 5070
+593:	画面のフォーマットは DXGI_FORMAT_R8G8B8A8_UNORM です
+593:	16bit Zバッファフォーマットは DXGI_FORMAT_D16_UNORM です
+594:	24bit Zバッファフォーマットは DXGI_FORMAT_D24_UNORM_S8_UINT です
+594:	32bit Zバッファフォーマットは DXGI_FORMAT_D32_FLOAT です
+594:	16bit カラーフォーマットは DXGI_FORMAT_B5G6R5_UNORM です
+594:	32bit カラーフォーマットは DXGI_FORMAT_B8G8R8X8_UNORM です
+594:	アルファ付き 16bit カラーフォーマットは DXGI_FORMAT_B4G4R4A4_UNORM です
+595:	アルファ付き 32bit カラーフォーマットは DXGI_FORMAT_R8G8B8A8_UNORM です
+595:	アルファテスト用 16bit カラーフォーマットは DXGI_FORMAT_B5G5R5A1_UNORM です
+595:	アルファテスト用 32bit カラーフォーマットは DXGI_FORMAT_R8G8B8A8_UNORM です
+595:	ＤＸＴ１テクスチャフォーマットは DXGI_FORMAT_BC1_UNORM です
+595:	ＤＸＴ２テクスチャフォーマットは使えません
+595:	ＤＸＴ３テクスチャフォーマットは DXGI_FORMAT_BC2_UNORM です
+597:	ＤＸＴ４テクスチャフォーマットは使えません
+597:	ＤＸＴ５テクスチャフォーマットは DXGI_FORMAT_BC3_UNORM です
+597:	BC7_UNORM テクスチャフォーマットは DXGI_FORMAT_BC7_UNORM です
+597:	BC7_UNORM_SRGB テクスチャフォーマットは DXGI_FORMAT_BC7_UNORM_SRGB です
+597:	ABGR 整数 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16B16A16_UNORM です
+598:	ABGR 浮動小数点 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16B16A16_FLOAT です
+598:	ABGR 浮動小数点 32 ビット型カラーフォーマットは DXGI_FORMAT_R32G32B32A32_FLOAT です
+598:	１チャンネル整数 8 ビット型カラーフォーマットは DXGI_FORMAT_R8_UNORM です
+598:	１チャンネル整数 16 ビット型カラーフォーマットは DXGI_FORMAT_R16_UNORM です
+598:	１チャンネル浮動小数点 16 ビット型カラーフォーマットは DXGI_FORMAT_R16_FLOAT です
+599:	１チャンネル浮動小数点 32 ビット型カラーフォーマットは DXGI_FORMAT_R32_FLOAT です
+599:	２チャンネル整数 8 ビット型カラーフォーマットは DXGI_FORMAT_R8G8_UNORM です
+599:	２チャンネル整数 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16_UNORM です
+599:	２チャンネル浮動小数点 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16_FLOAT です
+600:	２チャンネル浮動小数点 32 ビット型カラーフォーマットは DXGI_FORMAT_R32G32_FLOAT です
+600:	描画用 16bit カラーフォーマットは DXGI_FORMAT_B5G6R5_UNORM です
+600:	描画用 32bit カラーフォーマットは DXGI_FORMAT_B8G8R8X8_UNORM です
+600:	描画用アルファ付き 32bit カラーフォーマットは DXGI_FORMAT_R8G8B8A8_UNORM です
+600:	描画用 ABGR 整数 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16B16A16_UNORM です
+601:	描画用 ABGR 浮動小数点 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16B16A16_FLOAT です
+601:	描画用 ABGR 浮動小数点 32 ビット型カラーフォーマットは DXGI_FORMAT_R32G32B32A32_FLOAT です
+601:	描画用１チャンネル整数 8 ビット型カラーフォーマットは DXGI_FORMAT_R8_UNORM です
+601:	描画用１チャンネル整数 16 ビット型カラーフォーマットは DXGI_FORMAT_R16_UNORM です
+601:	描画用１チャンネル浮動小数点 16 ビット型カラーフォーマットは DXGI_FORMAT_R16_FLOAT です
+602:	描画用１チャンネル浮動小数点 32 ビット型カラーフォーマットは DXGI_FORMAT_R32_FLOAT です
+602:	描画用２チャンネル整数 8 ビット型カラーフォーマットは DXGI_FORMAT_R8G8_UNORM です
+602:	描画用２チャンネル整数 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16_UNORM です
+602:	描画用２チャンネル浮動小数点 16 ビット型カラーフォーマットは DXGI_FORMAT_R16G16_FLOAT です
+603:	描画用２チャンネル浮動小数点 32 ビット型カラーフォーマットは DXGI_FORMAT_R32G32_FLOAT です
+603:	使用する機能レベル:D3D_FEATURE_LEVEL_11_1
+603:	同時にレンダリングできるバッファの数:8
+603:	最大テクスチャサイズ　幅:16384 高さ:16384
+604:	標準描画用の頂点バッファの作成.... 成功
+604:	シェーダーコード関係の初期化.... 成功
+617:	各種シェーダー用定数バッファの作成.... 成功
+618:	各種 ID3D11InputLayout の作成.... 成功
+629:	画像の単純転送処理の初期化... 成功
+630:	深度バッファを作成します.... 成功
+631:	フォントの初期化を行います
+633:	フォントの初期化は正常に終了しました
+709:	文字コードバッファの初期化を行います... 完了しました
+727:ＤＸライブラリの初期化処理終了
+743:画像ファイル C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\UI\KEY.png がありません
+745:File Open Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\BGM
+745:Sound File Load Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\BGM
+747:File Open Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\BGM
+747:Sound File Load Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\BGM
+748:File Open Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\BGM
+748:Sound File Load Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\BGM
+749:File Open Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\SE\Player_Die.mp3
+749:Sound File Load Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\SE\Player_Die.mp3
+750:File Open Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sond\SE\Enemy1_Die.mp3
+750:Sound File Load Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sond\SE\Enemy1_Die.mp3
+750:File Open Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\SE\Enenmy2_Die.mp3
+751:Sound File Load Error : C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Sound\SE\Enenmy2_Die.mp3
+782:画像ファイル C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Player\Player_Inversion.png がありません
+803:画像ファイル C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Enemy\Enemy2_png がありません
+825:画像ファイル C:\Users\PC_User\OneDrive\Desktop\学校関係\Git\Gravity-Zero\Project\Project1\Data\Enemy\Enemy2_die.png がありません
+20143:フォントの初期化を行います
+20143:フォントの初期化は正常に終了しました
+20174:d3d11.dll の解放 1
+20175:dxgi.dll の解放 1
+20175:Direct3D11 のオブジェクト数を出力
+20177:Direct3D11 のオブジェクト合計数 : 0
+20177:DirectInput 関連の終了処理... 完了
+20178:サウンド関連の終了処理... 完了
+20186:ウィンドウ関連の終了処理... ウインドウを閉じようとしています
+20189:ウインドウが破棄されようとしています
+20190:ソフトを終了する準備が整いました
+20259:完了
+20260:ＣＯＭを終了... 完了
+20260:
+20261:Alloc memory dump
+20261:	Total size:0(0.000kb)  Alloc num:0
+20261:

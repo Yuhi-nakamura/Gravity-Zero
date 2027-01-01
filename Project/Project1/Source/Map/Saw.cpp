@@ -64,7 +64,7 @@ void UpdateSaw()
 		{
 			Saw->angle += 0.1f;
 
-			if (CheckSquareSquarebody(&player->body, &Saw->body))
+			if (CheckSquareSquarebody(&player->body, &Saw->body) && player->active)
 			{
 				PlayerDead();
 			}
