@@ -10,5 +10,5 @@ void DrawEnemy();
 void FinEnemy();
 
 //”z’u
-void EnemySpawn();
+void EnemySpawn(EnemyData* enemy);
 

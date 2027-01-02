@@ -1,6 +1,8 @@
 #include "EnemyManager.h"
 #include "Enemy1.h"
 #include "Enemy2.h"
+#include "../Map/MapChip.h"
+#include "../Map/MapParameter.h"
 
 int g_EnemyTimer = 0;
 
@@ -55,7 +57,18 @@ void FinEnemy()
 	FinEnemy2();
 }
 
-void EnemySpawn()
+void EnemySpawn(EnemyData* enemy)
 {
+	for (int i = 0; i < MAP_CHIP_Y_NUM; i++)
+	{
+		for (int j = 0; j < MAP_CHIP_X_NUM; j++)
+		{
+			MapChipData mapchip = GetMapChipData(j, i);
 
+			if (mapchip.mapChip == NORMAL_BLOCK)
+			{
+
+			}
+		}
+	}
 }
